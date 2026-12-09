@@ -924,3 +924,5 @@ analysis_options.yaml
 .flutter-plugins-dependencies
 /.firebase
 .flutter-plugins-dependencies
+/.firebase
+.flutter-plugins-dependencies
