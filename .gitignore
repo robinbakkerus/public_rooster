@@ -923,3 +923,4 @@ analysis_options.yaml
 *.cmake
 .flutter-plugins-dependencies
 /.firebase
+.flutter-plugins-dependencies
