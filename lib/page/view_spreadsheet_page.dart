@@ -28,7 +28,8 @@ class _ViewSchemaPageState extends State<ViewSchemaPage> with AppMixin {
 
   @override
   void initState() {
-    AppController.instance.setActiveDate(DateTime.now());
+    DateTime date = AppData.instance.useActiveDate;
+    AppController.instance.setActiveDate(date);
     _getMetaData();
 
     AppEvents.onSpreadsheetReadyEvent(_onReady);
@@ -46,7 +47,7 @@ class _ViewSchemaPageState extends State<ViewSchemaPage> with AppMixin {
         _spreadSheets = AppData.instance.activeSpreadsheets;
         _activeSpreadsheet =
             AppHelper.instance.findSpreadsheetByCurrentDate(_spreadSheets);
-        _setStateActions(DateTime.now());
+        _setStateActions(AppData.instance.useActiveDate);
       });
     }
   }
@@ -204,7 +205,7 @@ class _ViewSchemaPageState extends State<ViewSchemaPage> with AppMixin {
   List<DataCell> _buildDataCells(FsSpreadsheetRow fsRow) {
     List<DataCell> result = [];
 
-    final DateTime today = DateTime.now();
+    final DateTime today = AppData.instance.useActiveDate;
     final bool isToday = fsRow.date.day == today.day &&
         fsRow.date.month == today.month &&
         fsRow.date.year == today.year;

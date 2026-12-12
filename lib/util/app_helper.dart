@@ -14,7 +14,7 @@ class AppHelper {
   static final AppHelper instance = AppHelper._();
 
   FsSpreadsheet findSpreadsheetByCurrentDate(List<FsSpreadsheet> spreadSheets) {
-    DateTime now = DateTime.now();
+    DateTime now = AppData.instance.useActiveDate;
     FsSpreadsheet? result = spreadSheets
         .firstWhereOrNull((e) => e.year == now.year && e.month == now.month);
 
@@ -74,7 +74,8 @@ class AppHelper {
     final lastDay = DateTime(startDate.year, startDate.month + 1, 0).day;
     return List<DateTime>.generate(
       lastDay - startDate.day + 1,
-      (index) => DateTime(startDate.year, startDate.month, startDate.day + index),
+      (index) =>
+          DateTime(startDate.year, startDate.month, startDate.day + index),
     );
   }
 

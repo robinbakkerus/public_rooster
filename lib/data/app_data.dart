@@ -13,6 +13,8 @@ class AppData {
 
   RunMode runMode = version.appRunModus;
 
+  DateTime useActiveDate = DateTime.now(); //DateTime(2027, 3, 1);
+
   List<TrainingGroup> trainingGroups = [];
   List<ActiveTrainingGroup> activeTrainingGroups = [];
   DateTime _activeDate = DateTime(2024, 1, 1);
