@@ -927,3 +927,4 @@ analysis_options.yaml
 /.firebase
 .flutter-plugins-dependencies
 .flutter-plugins-dependencies
+*.cache
