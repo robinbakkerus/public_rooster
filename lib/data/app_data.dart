@@ -15,7 +15,8 @@ class AppData {
 
   // by manipulating this date we can test future months with summer trainer and SG
   // NOTE you may have to update the isFinal property in Firestore streadsheet_acc table!
-  DateTime useActiveDate = DateTime.now(); //DateTime(2027, 3, 1);
+  DateTime useActiveDate = DateTime.now();
+  // DateTime useActiveDate = DateTime(2027, 1, 1);
 
   List<TrainingGroup> trainingGroups = [];
   List<ActiveTrainingGroup> activeTrainingGroups = [];
