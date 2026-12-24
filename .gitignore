@@ -928,3 +928,5 @@ analysis_options.yaml
 .flutter-plugins-dependencies
 .flutter-plugins-dependencies
 *.cache
+*.cache
+.flutter-plugins-dependencies
