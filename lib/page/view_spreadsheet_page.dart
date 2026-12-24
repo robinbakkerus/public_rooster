@@ -177,9 +177,11 @@ class _ViewSchemaPageState extends State<ViewSchemaPage> with AppMixin {
         continue;
       }
 
-      WidgetStateColor col = _getRowColor(fsRow);
-      DataRow dataRow = DataRow(cells: _buildDataCells(fsRow), color: col);
-      result.add(dataRow);
+      if (fsRow.date.weekday != DateTime.sunday) {
+        WidgetStateColor col = _getRowColor(fsRow);
+        DataRow dataRow = DataRow(cells: _buildDataCells(fsRow), color: col);
+        result.add(dataRow);
+      }
     }
 
     return result;
